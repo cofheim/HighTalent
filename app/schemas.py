@@ -1,9 +1,9 @@
 import datetime
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class AnswerBase(BaseModel):
-    text: str
+    text: str = Field(..., min_length=1)
     user_id: str
 
 
@@ -20,7 +20,7 @@ class AnswerRead(AnswerBase):
 
 
 class QuestionBase(BaseModel):
-    text: str
+    text: str = Field(..., min_length=1)
 
 
 class QuestionCreate(QuestionBase):
