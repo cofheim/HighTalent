@@ -1,0 +1,70 @@
+.env
+.venv
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.cache/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Python packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Logs
+logs/
+*.log
+log.txt
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Unit test / reports
+junit.xml
+test-results/
+
+# Type checkers
+.pyright/
+
+# Databases
+*.sqlite3
+*.db
+
+# OS
+Desktop.ini
